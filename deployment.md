@@ -1,1 +1,4 @@
 # Deployment
+Deployment van de app op Heroku verliep niet gemakkelijk. In het begin leek het makkelijk toen er een live demo werd gedaan maar toen ik paar dagen later thuis weer ging proberen kreeg ik veel errors. In het begin ging ik uren kijken naar video's hoe het moet en dit hielp deels sinds mensen het verschillend deden. Op een gegeven moment ging ik het vragen in de Teams chat en Sam kwam snel met een antwoord wat hielp. Achteraf gezien had ik het eerder moeten vragen aangezien op YouTube niemand Heroku ging connecten met MongoDB. 
+
+Daarnaast kreeg ik een andere foutmelding en toen ging ik het eerst zelf nog proberen omdat de antwoord op de vorig vraag nogal obvious was. Maar once again kwam ik er niet uit en toen bleek dat het weer lag aan MongoDB maar dit keer met de IP adress. Dit was verwarrend omdat wij eerst ip moest whitelisten op MongoDB en later toch iedereen toegang moest geven voor MongoDB. 

@@ -1,3 +1,3 @@
 👋
 
-Hi, dit is de Wiki voor blok tech!
+Hi, dit is de Wiki van Cheun voor Blok Tech!
