@@ -1,2 +1,2 @@
 # Interface
-De interface van mijn app is minimalistisch. Dit komt o.a. omdat ik 1 hoofdfunctie hebt en ik graag wilde focussen op hoe het werkt in de back-end in plaats van de design.
+Voor mijn app had ik niet specifiek een device in mijn gedachte. Qua gebruik wordt de web applicatie hoog waarschijnlijk meer gebruikt op desktop dan mobiel maar aangezien ik liever mobile first ontwerp had ik niet rekening gehouden met beiden. Ik had ervoor gekozen om een minimaal UI te ontwerpen met 1 kolom die responsive is door middel van GRID. Reden is dat ik mij wil focussen op Javascript aangezien dat nieuw voor mij is en ik er graag mee wil experimenteren.
