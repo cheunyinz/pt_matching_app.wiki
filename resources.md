@@ -10,3 +10,6 @@ Ik heb ontzettend veel bronnen gebruikt van internet maar dit zijn de bronnen wa
 - Stackshare. (2020). EJS vs Handlebars.js. https://stackshare.io/stackups/ejs-vs-handlebars
 - TheNetNinja. (2022). TheNetNinja. https://www.youtube.com/c/TheNetNinja
 - MongoDB. (2022). Query and Projection Operators — MongoDB Manual. Geraadpleegd op 18 maart 2022, van https://docs.mongodb.com/manual/reference/operator/query/
+- MDN. (2022, 18 februari). Window.localStorage - Web APIs | MDN. MDN Web Docs. Geraadpleegd op 18 maart 2022, van https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+- Haritha Computers & Technology. (2019, 13 maart). local storage javascript pass dropdown select option value to next page [Video]. YouTube. https://www.youtube.com/watch?v=0fYuREeRCAo&t=1s
+- Coding Journey. (2018, 11 juli). REST Countries API [Video]. YouTube. https://www.youtube.com/watch?v=THZyM2z8s-o&t=3939s
