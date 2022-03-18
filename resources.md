@@ -9,3 +9,4 @@ Ik heb ontzettend veel bronnen gebruikt van internet maar dit zijn de bronnen wa
 - Raddy Dev. (2022). Raddy Dev. https://www.youtube.com/c/RaddyDev
 - Stackshare. (2020). EJS vs Handlebars.js. https://stackshare.io/stackups/ejs-vs-handlebars
 - TheNetNinja. (2022). TheNetNinja. https://www.youtube.com/c/TheNetNinja
+- MongoDB. (2022). Query and Projection Operators — MongoDB Manual. Geraadpleegd op 18 maart 2022, van https://docs.mongodb.com/manual/reference/operator/query/
