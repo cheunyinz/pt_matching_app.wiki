@@ -56,3 +56,7 @@ Het moeilijk aan op het internet zoeken is dat ik eigenlijk niet wist waar ik na
 
 Ik probeerde ook client side data te combineren met server side maar dat ging ook niet...
 
+## Week 6
+In week 6 was ik nog steeds druk bezig met de back-end. Voor Front-end had ik nog niks maar ik ging dat pas na back-end doen omdat die deadline eerder was.
+Ik was bezig met het proberen ervoor te zorgen dat gebruikers zelf vakantiebestemmingen kan uploaden met een foto door middel van Multer. 
+

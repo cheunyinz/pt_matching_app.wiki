@@ -13,7 +13,6 @@ Het was een uitdaging om de juiste info op de juiste plek te krijgen maar door d
 Om de lijst van landen te krijgen heb ik de REST Countries data api gebruikt. Hierdoor hoefde ik niet alle landen zelf handmatig invullen. 
 In principe was het vrij simpel om deze api werkend te maken. Ik gebruikte een YouTube tutorial die ik van Danian had doorgestuurd gekregen en het verliep goed. Eerst moet ik de data uit de api fetchen(ophalen) via de client side Javascript en daar ging ik ook gelijk die data omzetten in een json en dat dan direct in een < option > element plaatsen waarbij het dan vervolgens in mijn html wordt toegevoegd.
 
-In de voorbeeld gebruikte ze .then en .catch dus hier heb ik een aysnc await function van gemaakt om consistentie te houden met rest van mijn code.
 
 ## Bronnen:
 - MongoDB. (2022). Query and Projection Operators — MongoDB Manual. Geraadpleegd op 18 maart 2022, van https://docs.mongodb.com/manual/reference/operator/query/
